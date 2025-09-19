@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./public/css/b5.css">
+    <link rel="stylesheet" href="./public/css/main.css">
+    <script src="./public/js/popper.js"></script>
+    <script src="./public/js/b5.js"></script>
+    <script src="./public/js/leader-line.js"></script>
+    <title>Arbol de Expresiones</title>
+</head>
+<body>
+    <div class="container mt-4">
+        <div class="row justify-content-around">
+            <div class="col-12 text-center">
+                <h1 class="text-primary">Arbol de Expresiones</h1>
+                <hr>
+            </div>
+            <div class="col-md-4">
+                <label for="expresion">Ingresa una operacion matematica simple</label>
+                <input type="text" class="form-control mb-3" id="expresion">
+                <button id="btn_generar" class="btn btn-primary w-100 mb-3">Generar Arbol</button>
+            </div>
+            <div class="col-12">
+                <div id="contenido_arbol" class="row justify-content-around" style="height: 500px;"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="./public/js/main.js"></script>
+</body>
+</html>
